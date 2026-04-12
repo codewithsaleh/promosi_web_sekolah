@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>UP Studio | Solusi Digitalisasi Sekolah Modern</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#0ea5e9",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#f0dbff",
+                        "on-tertiary-fixed": "#2c0051",
+                        "surface-container-high": "#e6e8ea",
+                        "inverse-primary": "#89ceff",
+                        "surface": "#f7f9fb",
+                        "surface-container-highest": "#e0e3e5",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-fixed": "#001e2f",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-primary-fixed-variant": "#004c6e",
+                        "on-tertiary-container": "#4d0087",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-bright": "#f7f9fb",
+                        "surface-dim": "#d8dadc",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "secondary-fixed": "#acedff",
+                        "inverse-on-surface": "#eff1f3",
+                        "outline": "#6e7881",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eceef0",
+                        "on-primary-container": "#003751",
+                        "on-secondary-container": "#006172",
+                        "primary-fixed": "#c9e6ff",
+                        "outline-variant": "#bec8d2",
+                        "surface-variant": "#e0e3e5",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#006591",
+                        "secondary-container": "#57dffe",
+                        "tertiary-container": "#bf7dff",
+                        "background": "#f7f9fb",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#3e4850",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "primary": "#006591",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ddb7ff",
+                        "on-secondary-fixed": "#001f26",
+                        "on-tertiary-fixed-variant": "#6900b3",
+                        "secondary": "#00687a",
+                        "on-background": "#191c1e",
+                        "tertiary": "#842bd2",
+                        "primary-fixed-dim": "#89ceff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            border-top: 1px solid rgba(255, 255, 255, 0.4);
+            border-left: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #006591 0%, #0ea5e9 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .primary-gradient {
+            background: linear-gradient(135deg, #006591 0%, #57dffe 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-lg shadow-[0px_20px_40px_rgba(0,101,145,0.06)]">
+        <div class="flex justify-between items-center px-4 lg:px-8 py-3 lg:py-4 max-w-7xl mx-auto">
+            <a href="index.html"
+                class="flex items-center gap-2 sm:gap-3 text-lg sm:text-xl font-bold font-headline tracking-tighter group">
+                <img src="assets/Logo.png" alt="Logo"
+                    class="h-8 w-8 sm:h-10 sm:w-10 object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-300">
+                <span class="bg-gradient-to-r from-sky-600 to-cyan-400 bg-clip-text text-transparent">UP Studio</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a class="text-slate-600 hover:text-sky-600 transition-colors font-headline text-sm tracking-tight"
+                    href="index.html">Home</a>
+                <a class="text-slate-600 hover:text-sky-600 transition-colors font-headline text-sm tracking-tight"
+                    href="index.html#solutions">Solusi</a>
+                <a class="text-slate-600 hover:text-sky-600 transition-colors font-headline text-sm tracking-tight"
+                    href="index.html#pricing">Harga</a>
+                <a class="text-slate-600 hover:text-sky-600 transition-colors font-headline text-sm tracking-tight"
+                    href="index.html#service">Layanan</a>
+            </div>
+            <a href="https://wa.me/62895617017479?text=Halo%20UP%20Studio%2C%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20pembuatan%20Web%2FAplikasi%20untuk%20sekolah%2Finstitusi%20saya."
+                target="_blank"
+                class="primary-gradient text-white px-6 py-2.5 rounded-xl font-headline font-semibold text-sm scale-95 hover:scale-100 active:scale-90 transition-transform shadow-lg shadow-primary/20 flex items-center justify-center">
+                Hubungi Kami
+            </a>
+        </div>
+    </nav>
+        <main class="pt-24 lg:pt-32 overflow-x-hidden min-h-screen pb-24 bg-surface/30 relative">
+            
+        <!-- Background Decor -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-secondary-container/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <!-- Title -->
+            <div class="text-center mb-16">
+                <span class="inline-block py-1 px-4 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-widest uppercase mb-4 shadow-sm border border-primary/20">Ekosistem SISMAS</span>
+                <h1 class="text-3xl md:text-5xl font-extrabold font-headline mb-4">Fitur Lengkap <span class="text-gradient">Smart System</span></h1>
+                <p class="text-on-surface-variant max-w-2xl mx-auto leading-relaxed">Ekosistem digital terintegrasi untuk seluruh sivitas akademika. Tekan panah pada masing-masing peran di bawah untuk melihat detail fiturnya.</p>
+            </div>
+
+            <!-- Accordion Container -->
+            <div class="space-y-6 max-w-5xl mx-auto">
+                
+                <!-- 1. Administrator -->
+                <div class="glass-card rounded-2xl border border-white/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white/50">
+                    <button class="w-full p-6 flex items-center justify-between text-left hover:bg-white/40 transition-colors group focus:outline-none" onclick="toggleAccordion('role-admin', 'icon-admin')">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500 to-pink-500 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-rose-500/30 shrink-0">
+                                <span class="material-symbols-outlined text-2xl">admin_panel_settings</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline font-bold text-xl text-on-surface">Administrator</h3>
+                                <p class="text-sm text-on-surface-variant mt-1">Super Control & Manajemen Ekosistem</p>
+                            </div>
+                        </div>
+                        <span id="icon-admin" class="material-symbols-outlined transform transition-transform duration-300 text-on-surface bg-white/50 p-2 rounded-full border border-white rotate-180 shrink-0 hidden sm:block">expand_more</span>
+                    </button>
+                    <div id="role-admin" class="overflow-hidden transition-all duration-500 max-h-[3000px] opacity-100 border-t border-white/40">
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white/20">
+                            <!-- Cards -->
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">monitoring</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Dashboard Analytics</h4><p class="text-xs text-slate-500 leading-relaxed">Visualisasi grafik pendaftaran (PPDB), status user, dan konten melalui Chart.js.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">upgrade</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Kenaikan Kelas</h4><p class="text-xs text-slate-500 leading-relaxed">Otomasi pemindahan siswa antar tingkat kelas secara massal.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">how_to_reg</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">PPDB Express</h4><p class="text-xs text-slate-500 leading-relaxed">Custom Form Fields, admin bisa menambah/mengurangi kolom input pendaftaran.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">manage_accounts</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Manajemen User & Role</h4><p class="text-xs text-slate-500 leading-relaxed">Kendali penuh atas akun Admin, Guru, Siswa, Orang Tua, dan Pegawai.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">web</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Dynamic CMS Content</h4><p class="text-xs text-slate-500 leading-relaxed">Kelola Hero Slider, Berita/Blog, Galeri Foto, dan Pengumuman dari UI.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">monetization_on</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Keuangan (SPP)</h4><p class="text-xs text-slate-500 leading-relaxed">Monitoring tagihan bulanan siswa dan pengaturan nomor rekening transfer.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">location_on</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Geolocation Rules</h4><p class="text-xs text-slate-500 leading-relaxed">Mengatur titik koordinat sekolah dan pantau perimeter radius validasi GPS.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">chat_bubble</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">WA Notification Center</h4><p class="text-xs text-slate-500 leading-relaxed">Integrasi API WhatsApp untuk ngirim notifikasi bolos otomatis ke orang tua.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">palette</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Visual Branding Engine</h4><p class="text-xs text-slate-500 leading-relaxed">Ubah Logo, Nama Situs, dan Tema Warna secara dinamis langsung dari UI.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-rose-500 mt-1 shrink-0">history</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Log Aktivitas Server</h4><p class="text-xs text-slate-500 leading-relaxed">Audit trail untuk memantau setiap aksi yang dilakukan oleh seluruh user.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Guru -->
+                <div class="glass-card rounded-2xl border border-white/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white/50">
+                    <button class="w-full p-6 flex items-center justify-between text-left hover:bg-white/40 transition-colors group focus:outline-none" onclick="toggleAccordion('role-guru', 'icon-guru')">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-blue-500/30 shrink-0">
+                                <span class="material-symbols-outlined text-2xl">school</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline font-bold text-xl text-on-surface">Guru Pendidik</h3>
+                                <p class="text-sm text-on-surface-variant mt-1">Smart Teaching & Evaluasi</p>
+                            </div>
+                        </div>
+                        <span id="icon-guru" class="material-symbols-outlined transform transition-transform duration-300 text-on-surface bg-white/50 p-2 rounded-full border border-white shrink-0 hidden sm:block">expand_more</span>
+                    </button>
+                    <div id="role-guru" class="overflow-hidden transition-all duration-500 max-h-0 opacity-0 border-t border-white/40">
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white/20">
+                            <!-- Cards -->
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">library_books</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">E-Learning Materials</h4><p class="text-xs text-slate-500 leading-relaxed">Unggah materi belajar (PDF, Video Link, Dokumen) antarmuka bersih.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">assignment</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Task Management</h4><p class="text-xs text-slate-500 leading-relaxed">Buat tugas, tentukan tenggat waktu, dan rilis nilai hasil pekerjaan interaktif.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">quiz</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Ujian Online (CBT)</h4><p class="text-xs text-slate-500 leading-relaxed">Buat bank soal, set timing test, dan jalankan ujian otomatis anti-contek.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">grading</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">E-Rapor Input</h4><p class="text-xs text-slate-500 leading-relaxed">Input nilai eksakta/ekskul siswa untuk diakumulasikan jadi lembar Rapor.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">groups</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Wali Kelas Panel</h4><p class="text-xs text-slate-500 leading-relaxed">Akses khusus guru wali kelas pantau perkembangan murid.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">pin_drop</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">GPS Attendance</h4><p class="text-xs text-slate-500 leading-relaxed">Melakukan absensi fingerprint/mandiri dari app dengan validasi lokasi.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1 md:col-span-2 lg:col-span-1">
+                                <span class="material-symbols-outlined text-blue-500 mt-1 shrink-0">forum</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Internal Messaging</h4><p class="text-xs text-slate-500 leading-relaxed">Berkomunikasi langsung dengan siswa atau wali murid via Chat terintegrasi.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Siswa -->
+                <div class="glass-card rounded-2xl border border-white/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white/50">
+                    <button class="w-full p-6 flex items-center justify-between text-left hover:bg-white/40 transition-colors group focus:outline-none" onclick="toggleAccordion('role-siswa', 'icon-siswa')">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-orange-500/30 shrink-0">
+                                <span class="material-symbols-outlined text-2xl">face</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline font-bold text-xl text-on-surface">Pelajar / Siswa</h3>
+                                <p class="text-sm text-on-surface-variant mt-1">Interactive Learning</p>
+                            </div>
+                        </div>
+                        <span id="icon-siswa" class="material-symbols-outlined transform transition-transform duration-300 text-on-surface bg-white/50 p-2 rounded-full border border-white shrink-0 hidden sm:block">expand_more</span>
+                    </button>
+                    <div id="role-siswa" class="overflow-hidden transition-all duration-500 max-h-0 opacity-0 border-t border-white/40">
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white/20">
+                            <!-- Cards -->
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-orange-500 mt-1 shrink-0">route</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Learning Journey</h4><p class="text-xs text-slate-500 leading-relaxed">Akses materi belajar dan submit tugas/kuis secara digital.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-orange-500 mt-1 shrink-0">computer</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Ujian Online</h4><p class="text-xs text-slate-500 leading-relaxed">Mengikuti ujian/tes berbasis komputer HP/Laptop.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-orange-500 mt-1 shrink-0">description</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Rapor Digital</h4><p class="text-xs text-slate-500 leading-relaxed">Lihat dan unduh file rekap hasil belajar semesteran tanpa harus ke sekolah.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-orange-500 mt-1 shrink-0">menu_book</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Perpus Digital</h4><p class="text-xs text-slate-500 leading-relaxed">Cari dan pinjam aset digital/buku melalui koleksi online perpustakaan.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-orange-500 mt-1 shrink-0">notifications_active</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Notifikasi Instan</h4><p class="text-xs text-slate-500 leading-relaxed">Pemberitahuan instan jika ada tugas baru, pengumuman jadwal, atau pesan.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-orange-500 mt-1 shrink-0">where_to_vote</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Smart Attendance</h4><p class="text-xs text-slate-500 leading-relaxed">Hanya bisa absen masuk/pulang jika terdeteksi di dalam batas sekolah.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Orang Tua -->
+                <div class="glass-card rounded-2xl border border-white/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white/50">
+                    <button class="w-full p-6 flex items-center justify-between text-left hover:bg-white/40 transition-colors group focus:outline-none" onclick="toggleAccordion('role-ortu', 'icon-ortu')">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-teal-500/30 shrink-0">
+                                <span class="material-symbols-outlined text-2xl">family_restroom</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline font-bold text-xl text-on-surface">Orang Tua / Wali</h3>
+                                <p class="text-sm text-on-surface-variant mt-1">Parental Monitoring System</p>
+                            </div>
+                        </div>
+                        <span id="icon-ortu" class="material-symbols-outlined transform transition-transform duration-300 text-on-surface bg-white/50 p-2 rounded-full border border-white shrink-0 hidden sm:block">expand_more</span>
+                    </button>
+                    <div id="role-ortu" class="overflow-hidden transition-all duration-500 max-h-0 opacity-0 border-t border-white/40">
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white/20">
+                            <!-- Cards -->
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-teal-600 mt-1 shrink-0">supervisor_account</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Multi-Account Child</h4><p class="text-xs text-slate-500 leading-relaxed">Satu akun dapat memantau profil lebih dari satu anak berturut-turut.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-teal-600 mt-1 shrink-0">insights</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Academic Monitoring</h4><p class="text-xs text-slate-500 leading-relaxed">Lihat grafik nilai, riwayat tugas telat, dan absensi harian secara real-time.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-teal-600 mt-1 shrink-0">visibility</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">E-Rapor Viewer</h4><p class="text-xs text-slate-500 leading-relaxed">Akses pandangan langsung untuk memantau nilai rapor anak per semesternya.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-teal-600 mt-1 shrink-0">receipt_long</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">SPP Payment Tracker</h4><p class="text-xs text-slate-500 leading-relaxed">Cek status pembayaran uang sekolah dan dapatkan detail rekening valid tujuan.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-teal-600 mt-1 shrink-0">notifications_active</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">WA Instant Alert</h4><p class="text-xs text-slate-500 leading-relaxed">Terima rekam bukti pesanan bot bahwa anak sudah masuk/pulang di gerbang.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-teal-600 mt-1 shrink-0">support_agent</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Consultation Chat</h4><p class="text-xs text-slate-500 leading-relaxed">Ruang ngobrol eksklusif untuk mendiskusikan tabiat akademik dan kelakuan.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Pegawai -->
+                <div class="glass-card rounded-2xl border border-white/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white/50">
+                    <button class="w-full p-6 flex items-center justify-between text-left hover:bg-white/40 transition-colors group focus:outline-none" onclick="toggleAccordion('role-staf', 'icon-staf')">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-purple-500/30 shrink-0">
+                                <span class="material-symbols-outlined text-2xl">badge</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline font-bold text-xl text-on-surface">Pegawai & Staf</h3>
+                                <p class="text-sm text-on-surface-variant mt-1">Efisiensi Administrasi Kepegawaian</p>
+                            </div>
+                        </div>
+                        <span id="icon-staf" class="material-symbols-outlined transform transition-transform duration-300 text-on-surface bg-white/50 p-2 rounded-full border border-white shrink-0 hidden sm:block">expand_more</span>
+                    </button>
+                    <div id="role-staf" class="overflow-hidden transition-all duration-500 max-h-0 opacity-0 border-t border-white/40">
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white/20">
+                            <!-- Cards -->
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-purple-600 mt-1 shrink-0">fingerprint</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Presence System</h4><p class="text-xs text-slate-500 leading-relaxed">Absensi berbasis lokasi (Radius GPS) anti manipulasi untuk staf/pegawai.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-purple-600 mt-1 shrink-0">push_pin</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Bulletin Board</h4><p class="text-xs text-slate-500 leading-relaxed">Akses cepat mendownload file khusus atau pengumuman memo kepsek.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Pustakawan -->
+                <div class="glass-card rounded-2xl border border-white/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow bg-white/50">
+                    <button class="w-full p-6 flex items-center justify-between text-left hover:bg-white/40 transition-colors group focus:outline-none" onclick="toggleAccordion('role-perpus', 'icon-perpus')">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-400 to-amber-600 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-amber-500/30 shrink-0">
+                                <span class="material-symbols-outlined text-2xl">local_library</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline font-bold text-xl text-on-surface">Petugas Perpus</h3>
+                                <p class="text-sm text-on-surface-variant mt-1">Manajemen Koleksi Literasi</p>
+                            </div>
+                        </div>
+                        <span id="icon-perpus" class="material-symbols-outlined transform transition-transform duration-300 text-on-surface bg-white/50 p-2 rounded-full border border-white shrink-0 hidden sm:block">expand_more</span>
+                    </button>
+                    <div id="role-perpus" class="overflow-hidden transition-all duration-500 max-h-0 opacity-0 border-t border-white/40">
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 bg-white/20">
+                            <!-- Cards -->
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-amber-600 mt-1 shrink-0">auto_stories</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Book Cataloging</h4><p class="text-xs text-slate-500 leading-relaxed">Tambahan kode rak, klasifikasi edisi buku baru beserta ISBN-nya.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-amber-600 mt-1 shrink-0">assignment_return</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Loan Management</h4><p class="text-xs text-slate-500 leading-relaxed">Ketik NIS peminjaman buku beserta jadwal waktu telat denda jika melewati limit.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-amber-600 mt-1 shrink-0">analytics</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">History & Reports</h4><p class="text-xs text-slate-500 leading-relaxed">Lihat rekam histori nama yang meminjam buku per hari ini atau rekap sirkulasi ekspor eksel.</p></div>
+                            </div>
+                            <div class="glass-card p-5 rounded-xl border border-white/60 hover:border-primary/40 transition-all flex gap-4 bg-white/80 hover:-translate-y-1">
+                                <span class="material-symbols-outlined text-amber-600 mt-1 shrink-0">inventory_2</span>
+                                <div><h4 class="font-bold font-headline text-sm mb-1">Stock Tracking</h4><p class="text-xs text-slate-500 leading-relaxed">Stok buku dalam master otomatis potong jika dibawa pulang dan tambah saat dipindai balikan.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Promotional Banner -->
+            <div class="mt-20 max-w-5xl mx-auto pb-10">
+                <div class="glass-card rounded-3xl p-8 md:p-12 border border-white/50 shadow-xl bg-gradient-to-br from-white/60 to-primary/5 relative overflow-hidden flex flex-col md:flex-row items-center gap-10">
+                    
+                    <!-- Decorative Backgrounds -->
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+                    <div class="absolute bottom-0 left-0 w-48 h-48 bg-secondary-container/20 rounded-full blur-2xl translate-y-1/3 -translate-x-1/4"></div>
+                    
+                    <!-- Image -->
+                    <div class="relative w-48 h-48 md:w-64 md:h-64 shrink-0 z-10 mb-4 md:mb-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-full blur-xl hidden md:block"></div>
+                        <img src="assets/hero_sekolah.png" alt="Ilustrasi Smart System" class="w-full h-full object-contain relative z-10 drop-shadow-[0_20px_40px_rgba(0,0,0,0.15)] hover:scale-105 transition-transform duration-500">
+                    </div>
+                    
+                    <!-- Content -->
+                    <div class="flex-1 text-center md:text-left z-10 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/70 border border-white/80 shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                            <span class="text-xs font-bold text-slate-700 uppercase tracking-wider">Tersedia Sekarang</span>
+                        </div>
+                        
+                        <h2 class="text-3xl md:text-4xl font-extrabold font-headline text-on-surface">
+                            Transformasi Digital <span class="bg-gradient-to-r from-sky-600 to-cyan-400 bg-clip-text text-transparent">Tanpa Ribet</span>
+                        </h2>
+                        
+                        <p class="text-on-surface-variant max-w-lg mx-auto md:mx-0 leading-relaxed text-sm md:text-base">
+                            Tinggalkan cara lama yang menguras waktu dan kertas. Beralih ke administrasi cerdas, e-learning canggih, dan pantau perkembangan siswa hanya dari satu layar cerdas SISMAS.
+                        </p>
+                        
+                        <div class="pt-2">
+                             <div class="inline-flex items-center gap-3 bg-white/60 p-2 pr-6 rounded-2xl border border-white shadow-sm mb-6 max-w-max mx-auto md:mx-0">
+                                <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+                                     <span class="material-symbols-outlined text-primary text-2xl">loyalty</span>
+                                </div>
+                                <div class="text-left">
+                                     <p class="text-xs text-slate-500 font-medium tracking-wide uppercase">Harga Berlangganan</p>
+                                     <p class="font-headline font-bold flex items-end gap-1">Mulai <span class="text-xl md:text-2xl text-primary font-extrabold leading-none">Rp 500rb</span><span class="text-sm text-slate-500 pb-0.5">/ bln</span></p>
+                                </div>
+                             </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center gap-4">
+                            <a href="https://wa.me/62895617017479?text=Halo%20UP%20Studio%2C%20saya%20tertarik%20dengan%20Paket%20Smart%20System%20seharga%20500rb%2Fbulan.%20Bisa%20minta%20dikirimkan%20link%20demonya%3F" target="_blank" class="w-full sm:w-auto primary-gradient text-white px-8 py-3.5 rounded-xl font-headline font-semibold text-sm hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/30 transition-all flex items-center justify-center gap-2 group">
+                                <svg class="w-5 h-5 group-hover:-translate-y-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                Pesan Sistem
+                            </a>
+                            <a href="#" class="w-full sm:w-auto px-8 py-3.5 rounded-xl font-headline font-semibold text-sm bg-white/60 border border-white/80 hover:bg-white hover:shadow-md transition-all text-slate-700 flex items-center justify-center gap-2 group shadow-sm">
+                                <span class="material-symbols-outlined text-xl group-hover:scale-110 transition-transform text-slate-500">play_circle</span>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        function toggleAccordion(contentId, iconId) {
+            const content = document.getElementById(contentId);
+            const icon = document.getElementById(iconId);
+            const isClosed = content.classList.contains('max-h-0');
+            
+            // Logika auto-close section lain (Accordion Toggles)
+            const allContents = document.querySelectorAll('[id^="role-"]');
+            const allIcons = document.querySelectorAll('[id^="icon-"]');
+            
+            allContents.forEach(el => {
+                if(el.id !== contentId) {
+                    el.classList.remove('max-h-[3000px]', 'opacity-100');
+                    el.classList.add('max-h-0', 'opacity-0');
+                }
+            });
+            allIcons.forEach(el => {
+                if(el.id !== iconId) {
+                    el.classList.remove('rotate-180');
+                }
+            });
+
+            if (isClosed) {
+                // Expanding
+                content.classList.remove('max-h-0', 'opacity-0');
+                content.classList.add('max-h-[3000px]', 'opacity-100');
+                icon.classList.add('rotate-180');
+            } else {
+                // Collapsing
+                content.classList.remove('max-h-[3000px]', 'opacity-100');
+                content.classList.add('max-h-0', 'opacity-0');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+    <footer id="contact"
+        class="relative bg-slate-950/80 backdrop-blur-2xl border-t border-white/10 pt-16 lg:pt-20 pb-10 text-white overflow-hidden">
+        <!-- Glassmorphism decorative gradients -->
+        <div
+            class="absolute top-[-10%] left-[10%] w-[400px] h-[400px] bg-primary/10 rounded-full blur-[120px] pointer-events-none">
+        </div>
+        <div
+            class="absolute bottom-[-10%] right-[10%] w-[300px] h-[300px] bg-secondary-container/10 rounded-full blur-[100px] pointer-events-none">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="col-span-1 lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="glass-card p-2 rounded-xl bg-white/5 border border-white/10 shadow-[0_0_15px_rgba(14,165,233,0.3)]">
+                            <img src="assets/Logo.png" alt="Logo UP Studio" class="h-8 w-8 object-contain">
+                        </div>
+                        <span
+                            class="font-bold font-headline text-2xl tracking-wide bg-gradient-to-r from-sky-300 to-cyan-200 bg-clip-text text-transparent">UP
+                            Studio</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-8 font-body">
+                        Partner digital terbaik untuk pertumbuhan bisnis Anda. Kami membantu Anda Go Digital dengan
+                        strategi yang tepat dan desain yang memukau.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://web.facebook.com/people/Up-Studio/61577567066488/?mibextid=rS40aB7S9Ucbxw6v"
+                            target="_blank"
+                            class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex items-center justify-center hover:bg-sky-500/20 hover:border-sky-500/50 hover:text-sky-400 transition-all duration-300 text-slate-400 group">
+                            <svg class="w-5 h-5 group-hover:scale-110 transition-transform" fill="currentColor"
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                    clip-rule="evenodd"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/upstudiotech/" target="_blank"
+                            class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex items-center justify-center hover:bg-pink-500/20 hover:border-pink-500/50 hover:text-pink-400 transition-all duration-300 text-slate-400 group">
+                            <svg class="w-5 h-5 group-hover:scale-110 transition-transform" fill="currentColor"
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.468 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                                    clip-rule="evenodd"></path>
+                            </svg>
+                        </a>
+                        <a href="https://upstudio.id" target="_blank"
+                            class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex items-center justify-center hover:bg-emerald-500/20 hover:border-emerald-500/50 hover:text-emerald-400 transition-all duration-300 text-slate-400 group">
+                            <svg class="w-5 h-5 group-hover:scale-110 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                            </svg>
+                        </a>
+                        <a href="https://maps.app.goo.gl/swQkNsxqqW9qyqPy6" target="_blank"
+                            class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex items-center justify-center hover:bg-red-500/20 hover:border-red-500/50 hover:text-red-400 transition-all duration-300 text-slate-400 group">
+                            <svg class="w-5 h-5 group-hover:scale-110 transition-transform" fill="currentColor"
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M11.54 22.351l.07.04.028.016a.76.76 0 00.723 0l.028-.015.071-.041a16.975 16.975 0 001.144-.742 19.58 19.58 0 002.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 00-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 002.682 2.282 16.975 16.975 0 001.145.742zM12 13.5a3 3 0 100-6 3 3 0 000 6z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links 1 -->
+                <div>
+                    <h4 class="font-bold font-headline text-lg mb-6 text-white tracking-wide">Layanan</h4>
+                    <ul class="space-y-4 font-body">
+                        <li><a href="#packages"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Web
+                                Travel</a></li>
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Web
+                                Company Profile</a></li>
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Web
+                                Sekolah</a></li>
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Jasa
+                                Sosmed</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links 2 -->
+                <div>
+                    <h4 class="font-bold font-headline text-lg mb-6 text-white tracking-wide">Perusahaan</h4>
+                    <ul class="space-y-4 font-body">
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Tentang
+                                Sejarah</a></li>
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Portfolio</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Karir</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-slate-400 hover:text-sky-400 transition-colors text-sm hover:underline decoration-white/20 underline-offset-4">Kontak
+                                Kami</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-bold font-headline text-lg mb-6 text-white tracking-wide">Hubungi Kami</h4>
+                    <ul class="space-y-5 font-body">
+                        <li class="flex items-start gap-4 group">
+                            <div
+                                class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex shrink-0 items-center justify-center text-sky-400 group-hover:scale-110 group-hover:bg-sky-500/20 transition-all">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                                </svg>
+                            </div>
+                            <span class="text-slate-400 text-sm mt-1 leading-relaxed">Jl. Komp. Villa Mulia Sejahtera
+                                No.15-16, A M P L A S, Kec. Medan Amplas, Kota Medan, Sumatera Utara 20226</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <div
+                                class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex shrink-0 items-center justify-center text-sky-400 group-hover:scale-110 group-hover:bg-sky-500/20 transition-all">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                                </svg>
+                            </div>
+                            <span class="text-slate-400 text-sm">cs@upstudio.id</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <div
+                                class="w-10 h-10 rounded-xl glass-card bg-white/5 border border-white/10 flex shrink-0 items-center justify-center text-sky-400 group-hover:scale-110 group-hover:bg-sky-500/20 transition-all">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                                </svg>
+                            </div>
+                            <span class="text-slate-400 text-sm">+62 895 6170 17479</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 pb-4">
+                <p class="text-slate-500 text-sm font-body">
+                    &copy; 2026 UP Studio. All rights reserved.
+                </p>
+                <div class="flex gap-6 font-body">
+                    <a href="#"
+                        class="text-slate-500 hover:text-sky-400 text-sm transition-colors decoration-white/20 hover:underline underline-offset-4">Privacy
+                        Policy</a>
+                    <a href="#"
+                        class="text-slate-500 hover:text-sky-400 text-sm transition-colors decoration-white/20 hover:underline underline-offset-4">Terms
+                        of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
